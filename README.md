@@ -43,8 +43,8 @@ python -m unittest discover -s tests -v
 4. The included `.github/workflows/deploy.yml` automatically runs `python build.py` and publishes `dist/` for free!
 
 ### Option 2: Cloudflare Workers Static Assets (Free Global CDN)
-1. Run `python build.py` to generate `dist/`.
-2. Install Wrangler (`npm i -g wrangler`) or connect your GitHub repo in the Cloudflare Dashboard (**Workers & Pages -> Create -> Import a repository**) with build command `python build.py` and output directory `dist`.
+1. Connect your GitHub repo in the Cloudflare Dashboard (**Workers & Pages -> Create -> Import a repository**).
+2. Set the deploy command to `npx wrangler deploy`. `wrangler.jsonc` runs `python build.py` before deployment, generating the `dist/` directory configured for static assets. Python must be available in the build environment.
 
 ### Option 3: Render (Free Live FastAPI Service)
 1. Push this repo to GitHub.
