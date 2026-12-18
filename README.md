@@ -1,4 +1,4 @@
-# Chethan N Shetty — Python Portfolio (Zero JavaScript)
+# Chethan N Shetty — Python Portfolio
 
 A personal portfolio built **100% in Python, HTML, and CSS** with **zero JavaScript**.
 
